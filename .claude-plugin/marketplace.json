@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "tenth-man",
+  "owner": {
+    "name": "Francis Desjardins",
+    "url": "https://francisdesjardins.ca"
+  },
+  "description": "Install the tenth-man skill as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "tenth-man",
+      "source": "./",
+      "description": "Put a change everyone agrees on through one fresh dissenter bound to argue it is wrong, then answer every objection before deciding.",
+      "license": "MIT",
+      "keywords": ["review", "design", "decision", "dissent", "devils-advocate", "red-team"]
+    }
+  ]
+}
