@@ -1,0 +1,12 @@
+{
+  "name": "tenth-man",
+  "private": true,
+  "description": "Put a change everyone agrees on through one fresh dissenter bound to argue it is wrong, then answer every objection before deciding.",
+  "license": "MIT",
+  "repository": "github:francisdesjardins/tenth-man",
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}

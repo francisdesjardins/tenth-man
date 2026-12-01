@@ -1,0 +1,13 @@
+{
+  "name": "tenth-man",
+  "description": "Put a change everyone agrees on through one fresh dissenter bound to argue it is wrong, then answer every objection before deciding.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Francis Desjardins",
+    "url": "https://francisdesjardins.ca"
+  },
+  "homepage": "https://github.com/francisdesjardins/tenth-man",
+  "repository": "https://github.com/francisdesjardins/tenth-man",
+  "license": "MIT",
+  "keywords": ["review", "design", "decision", "dissent", "devils-advocate", "red-team"]
+}
