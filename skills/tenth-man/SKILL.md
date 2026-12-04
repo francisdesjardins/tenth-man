@@ -9,6 +9,7 @@ description: |
   something costly to undo: a public API, a protocol or a schema, a migration, a shared contract,
   a rename, an architecture choice, a dependency, a release. Not a substitute for a code review of
   a diff, nor for comparing options before anyone has picked one.
+argument-hint: "[model=<model>, default: the session's] [effort=<level>, default: the session's]"
 license: MIT
 compatibility: |
   Needs a way to start a fresh agent: a subagent tool, or a shell that can run an agent's CLI

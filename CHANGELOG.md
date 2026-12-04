@@ -22,6 +22,8 @@ changes go under Unreleased and the version stays 0.1.0.
 - The dissenter's model and effort: named in the request, else in the agent's instruction files,
   else the session's, with a question when the run falls below the recommendation (a strong
   model, effort high) and the user did not set it.
+- An `argument-hint` for Claude Code's autocomplete: `model=` and `effort=`, each with its
+  default, the session's.
 - A short, fixed list of questions, each with a default; `ask=no` skips them all.
 - Optional settings, all off by default and described in `references/settings.md`: `time=…`, a
   time target for each dissenter, kept by reading the clock; `dimensions=…`, the angles a single
